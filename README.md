@@ -41,22 +41,9 @@ cd personal-finance-dashboard
 Compile and Build:
 If you are using a build tool like Maven (assuming standard Java project structure):
 
-# For Maven
-mvn clean install
+INTERFACE :
 
-
-If you are compiling manually:
-
-javac -cp <path_to_libraries> src/main/java/com/yourpackage/FinanceApp.java
-
-
-Run the Application:
-You can execute the compiled JAR file:
-
-java -jar target/personal-finance-dashboard-1.0-SNAPSHOT.jar
-
-
-(Note: Replace target/personal-finance-dashboard-1.0-SNAPSHOT.jar with your actual compiled JAR file path.)
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/240dd4b1-61c8-4451-ba8d-5e09683932e9" />
 
 💡 Usage
 
